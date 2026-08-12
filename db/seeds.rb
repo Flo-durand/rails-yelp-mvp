@@ -7,3 +7,18 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+puts "Cleaning database..."
+Restaurant.destroy_all
+
+puts "Creating restaurants..."
+
+10.times do
+  Restaurant.create!(name: Faker::Restaurant.name,
+                      address: Faker::Address.full_address,
+                      category: Restaurant::CATEGORIES[rand(Restaurant::CATEGORIES.length)],
+                      phone_number: Faker::PhoneNumber.phone_number)
+  puts "Created a new restaurant"
+end
+
+puts "Finished! Created #{Restaurant.count} restaurants."

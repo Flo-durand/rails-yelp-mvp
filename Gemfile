@@ -16,7 +16,10 @@ gem "turbo-rails"
 gem "stimulus-rails"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem "jbuilder"
-
+# Build easy forms
+gem "simple_form"
+# Build random model instances
+gem 'faker'
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
 
@@ -57,3 +60,10 @@ group :development do
 end
 gem 'rspec-rails', group: [ :test ]
 gem 'rails-controller-testing', group: [ :test ]
+
+
+# create  config/initializers/simple_form.rb
+#       create  config/initializers/simple_form_bootstrap.rb
+#        exist  config/locales
+#       create  config/locales/simple_form.en.yml
+#       create  lib/templates/erb/scaffold/_form.html.erb

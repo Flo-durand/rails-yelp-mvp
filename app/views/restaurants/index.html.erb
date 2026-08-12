@@ -1,0 +1,10 @@
+<%= render "header" %>
+<div class="container">
+  <h2 class="fs-1">Restaurants</h2>
+  <ul>
+    <% @restaurants.each do |restaurant| %>
+      <li><%= link_to restaurant.name, restaurant_path(restaurant.id), class: "btn btn-success fs-2" %></li>
+    <% end %>
+  </ul>
+  <%= link_to "Add a restaurant", new_restaurant_path, class: "btn btn-primary"%>
+</div>
